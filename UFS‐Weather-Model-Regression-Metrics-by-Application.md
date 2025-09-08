@@ -18,3 +18,12 @@ This page hosts visual summaries of core-hour and memory usage metrics for each 
 * Parses core-hour and memory usage per test
 
 * Generates PNG plots stored in results/by_app/ and mirrored here
+
+## 📁 Regression Metrics by App
+
+Plots are organized by metric type:
+
+- [Walltime Plots](./regression_metrics/by_app/walltime)
+- [Memory Usage Plots](./regression_metrics/by_app/memsize)
+
+Each folder contains PNGs for individual apps, updated automatically.
