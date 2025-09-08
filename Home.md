@@ -19,10 +19,3 @@ Welcome to the ufs-wm-metrics wiki! This page hosts visual summaries of core-hou
 - Parses core-hour and memory usage per test
 
 - Generates PNG plots stored in results/by_app/ and mirrored here
-
-📁 Regression Metrics by App
-Plots are organized by metric type:
-
-- [Walltime Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/walltime)
-- [Memory Usage Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/memsize)
-- Each folder contains PNGs for individual apps, updated automatically.
