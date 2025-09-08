@@ -3,435 +3,661 @@
 This page is auto-generated from the latest regression results.
 
 ### 📈 Walltime
-- **datm_cdeps_3072x1536_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_3072x1536_cfsr.png)
-- **datm_cdeps_bulk_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_bulk_cfsr.png)
-- **datm_cdeps_bulk_gefs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_bulk_gefs.png)
-- **datm_cdeps_ciceC_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_ciceC_cfsr.png)
-- **datm_cdeps_control_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_cfsr.png)
-- **datm_cdeps_control_cfsr_faster**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_cfsr_faster.png)
-- **datm_cdeps_control_gefs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_gefs.png)
-- **datm_cdeps_debug_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_debug_cfsr.png)
-- **datm_cdeps_gfs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_gfs.png)
-- **datm_cdeps_iau_gefs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_iau_gefs.png)
-- **datm_cdeps_multiple_files_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_multiple_files_cfsr.png)
-- **datm_cdeps_mx025_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_mx025_cfsr.png)
-- **datm_cdeps_mx025_gefs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_mx025_gefs.png)
-- **datm_cdeps_restart_cfsr**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_restart_cfsr.png)
-- **datm_cdeps_stochy_gefs**: ![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_stochy_gefs.png)
-- **gnv1_nested**: ![](regression_metrics/by_app/walltime/hafsw/gnv1_nested.png)
-- **hafs_global_1nest_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_global_1nest_atm.png)
-- **hafs_global_multiple_4nests_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_global_multiple_4nests_atm.png)
-- **hafs_global_storm_following_1nest_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_global_storm_following_1nest_atm.png)
-- **hafs_regional_1nest_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_1nest_atm.png)
-- **hafs_regional_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm.png)
-- **hafs_regional_atm_gfdlmpv3**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_gfdlmpv3.png)
-- **hafs_regional_atm_ocn**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_ocn.png)
-- **hafs_regional_atm_ocn_wav**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_ocn_wav.png)
-- **hafs_regional_atm_thompson_gfdlsf**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_thompson_gfdlsf.png)
-- **hafs_regional_atm_wav**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_wav.png)
-- **hafs_regional_specified_moving_1nest_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_specified_moving_1nest_atm.png)
-- **hafs_regional_storm_following_1nest_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm.png)
-- **hafs_regional_storm_following_1nest_atm_ocn**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_debug**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_debug.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav_inline**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_inline.png)
-- **hafs_regional_telescopic_2nests_atm**: ![](regression_metrics/by_app/walltime/hafsw/hafs_regional_telescopic_2nests_atm.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav_mom6**: ![](regression_metrics/by_app/walltime/hafs-mom6w/hafs_regional_storm_following_1nest_atm_ocn_wav_mom6.png)
-- **atm_ds2s_docn_dice**: ![](regression_metrics/by_app/walltime/atm_ds2s/atm_ds2s_docn_dice.png)
-- **hafs_regional_datm_cdeps**: ![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_datm_cdeps.png)
-- **hafs_regional_docn**: ![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_docn.png)
-- **hafs_regional_docn_oisst**: ![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_docn_oisst.png)
-- **cpld_control_c12_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_c12_9deg.png)
-- **cpld_control_c24_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_c24_5deg.png)
-- **cpld_control_c24_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_c24_9deg.png)
-- **cpld_control_c48_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_c48_5deg.png)
-- **cpld_control_noaero_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_noaero_p8.png)
-- **cpld_control_nowave_noaero_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_nowave_noaero_p8.png)
-- **cpld_control_pdlib_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_control_pdlib_p8.png)
-- **cpld_debug_noaero_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_debug_noaero_p8.png)
-- **cpld_debug_pdlib_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_debug_pdlib_p8.png)
-- **cpld_mpi_pdlib_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_mpi_pdlib_p8.png)
-- **cpld_restart_c12_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c12_9deg.png)
-- **cpld_restart_c24_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c24_5deg.png)
-- **cpld_restart_c24_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c24_9deg.png)
-- **cpld_restart_c48_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c48_5deg.png)
-- **cpld_restart_pdlib_p8**: ![](regression_metrics/by_app/walltime/s2sw/cpld_restart_pdlib_p8.png)
-- **cpld_warmstart_c12_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c12_9deg.png)
-- **cpld_warmstart_c24_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c24_5deg.png)
-- **cpld_warmstart_c24_9deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c24_9deg.png)
-- **cpld_warmstart_c48_5deg**: ![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c48_5deg.png)
-- **cpld_2threads_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_2threads_p8.png)
-- **cpld_control_c192_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_c192_p8.png)
-- **cpld_control_ciceC_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_ciceC_p8.png)
-- **cpld_control_gefs**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_gefs.png)
-- **cpld_control_gfsv17**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_gfsv17.png)
-- **cpld_control_gfsv17_iau**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_gfsv17_iau.png)
-- **cpld_control_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8.png)
-- **cpld_control_p8.v2.sfc**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8.v2.sfc.png)
-- **cpld_control_p8_faster**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8_faster.png)
-- **cpld_control_p8_mixedmode**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8_mixedmode.png)
-- **cpld_control_qr_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_qr_p8.png)
-- **cpld_control_sfs**: ![](regression_metrics/by_app/walltime/s2swa/cpld_control_sfs.png)
-- **cpld_dcp_gefs**: ![](regression_metrics/by_app/walltime/s2swa/cpld_dcp_gefs.png)
-- **cpld_debug_gfsv17**: ![](regression_metrics/by_app/walltime/s2swa/cpld_debug_gfsv17.png)
-- **cpld_debug_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_debug_p8.png)
-- **cpld_decomp_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_decomp_p8.png)
-- **cpld_mpi_gfsv17**: ![](regression_metrics/by_app/walltime/s2swa/cpld_mpi_gfsv17.png)
-- **cpld_mpi_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_mpi_p8.png)
-- **cpld_restart_c192_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_c192_p8.png)
-- **cpld_restart_gefs**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gefs.png)
-- **cpld_restart_gfsv17**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gfsv17.png)
-- **cpld_restart_gfsv17_iau**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gfsv17_iau.png)
-- **cpld_restart_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_p8.png)
-- **cpld_restart_qr_p8**: ![](regression_metrics/by_app/walltime/s2swa/cpld_restart_qr_p8.png)
-- **cpld_control_noaero_p8_agrid**: ![](regression_metrics/by_app/walltime/s2s/cpld_control_noaero_p8_agrid.png)
-- **cpld_control_nowave_noaero_p8**: ![](regression_metrics/by_app/walltime/s2s/cpld_control_nowave_noaero_p8.png)
-- **regional_atmaq**: ![](regression_metrics/by_app/walltime/atmaq/regional_atmaq.png)
-- **regional_atmaq_canopy**: ![](regression_metrics/by_app/walltime/atmaq/regional_atmaq_canopy.png)
-- **regional_atmaq_debug**: ![](regression_metrics/by_app/walltime/atmaq/regional_atmaq_debug.png)
-- **datm_cdeps_lnd_era5**: ![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_era5.png)
-- **datm_cdeps_lnd_era5_rst**: ![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_era5_rst.png)
-- **datm_cdeps_lnd_gswp3**: ![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_gswp3.png)
-- **control_gfs_mpas**: ![](regression_metrics/by_app/walltime/atmmpas/control_gfs_mpas.png)
-- **atm_ds2s_docn_pcice**: ![](regression_metrics/by_app/walltime/atm_ds2s-pcice/atm_ds2s_docn_pcice.png)
-- **cpld_control_p8_lnd**: ![](regression_metrics/by_app/walltime/s2swal/cpld_control_p8_lnd.png)
-- **cpld_restart_p8_lnd**: ![](regression_metrics/by_app/walltime/s2swal/cpld_restart_p8_lnd.png)
-- **cpld_s2sa_p8**: ![](regression_metrics/by_app/walltime/s2swal/cpld_s2sa_p8.png)
-- **datm_cdeps_lm4_gswp3**: ![](regression_metrics/by_app/walltime/lnd-lm4/datm_cdeps_lm4_gswp3.png)
-- **datm_cdeps_lm4_gswp3_rst**: ![](regression_metrics/by_app/walltime/lnd-lm4/datm_cdeps_lm4_gswp3_rst.png)
-- **atmaero_control_p8**: ![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8.png)
-- **atmaero_control_p8_rad**: ![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8_rad.png)
-- **atmaero_control_p8_rad_micro**: ![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8_rad_micro.png)
-- **control_2threads_p8**: ![](regression_metrics/by_app/walltime/atm/control_2threads_p8.png)
-- **control_CubedSphereGrid**: ![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid.png)
-- **control_CubedSphereGrid_debug**: ![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid_debug.png)
-- **control_CubedSphereGrid_parallel**: ![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid_parallel.png)
-- **control_c192**: ![](regression_metrics/by_app/walltime/atm/control_c192.png)
-- **control_c384**: ![](regression_metrics/by_app/walltime/atm/control_c384.png)
-- **control_c384gdas**: ![](regression_metrics/by_app/walltime/atm/control_c384gdas.png)
-- **control_c48**: ![](regression_metrics/by_app/walltime/atm/control_c48.png)
-- **control_c48.v2.sfc**: ![](regression_metrics/by_app/walltime/atm/control_c48.v2.sfc.png)
-- **control_c48_lnd_iau**: ![](regression_metrics/by_app/walltime/atm/control_c48_lnd_iau.png)
-- **control_csawmg**: ![](regression_metrics/by_app/walltime/atm/control_csawmg.png)
-- **control_csawmg_debug**: ![](regression_metrics/by_app/walltime/atm/control_csawmg_debug.png)
-- **control_debug_p8**: ![](regression_metrics/by_app/walltime/atm/control_debug_p8.png)
-- **control_decomp_p8**: ![](regression_metrics/by_app/walltime/atm/control_decomp_p8.png)
-- **control_diag_debug**: ![](regression_metrics/by_app/walltime/atm/control_diag_debug.png)
-- **control_flake**: ![](regression_metrics/by_app/walltime/atm/control_flake.png)
-- **control_iovr4**: ![](regression_metrics/by_app/walltime/atm/control_iovr4.png)
-- **control_iovr4_gfdlmpv3**: ![](regression_metrics/by_app/walltime/atm/control_iovr4_gfdlmpv3.png)
-- **control_iovr5**: ![](regression_metrics/by_app/walltime/atm/control_iovr5.png)
-- **control_latlon**: ![](regression_metrics/by_app/walltime/atm/control_latlon.png)
-- **control_lndp**: ![](regression_metrics/by_app/walltime/atm/control_lndp.png)
-- **control_lndp_debug**: ![](regression_metrics/by_app/walltime/atm/control_lndp_debug.png)
-- **control_noqr_p8**: ![](regression_metrics/by_app/walltime/atm/control_noqr_p8.png)
-- **control_p8**: ![](regression_metrics/by_app/walltime/atm/control_p8.png)
-- **control_p8.v2.sfc**: ![](regression_metrics/by_app/walltime/atm/control_p8.v2.sfc.png)
-- **control_p8_faster**: ![](regression_metrics/by_app/walltime/atm/control_p8_faster.png)
-- **control_p8_lndp**: ![](regression_metrics/by_app/walltime/atm/control_p8_lndp.png)
-- **control_p8_mynn**: ![](regression_metrics/by_app/walltime/atm/control_p8_mynn.png)
-- **control_p8_rrtmgp**: ![](regression_metrics/by_app/walltime/atm/control_p8_rrtmgp.png)
-- **control_p8_ugwpv1**: ![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1.png)
-- **control_p8_ugwpv1_tempo**: ![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo.png)
-- **control_p8_ugwpv1_tempo_aerosol**: ![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo_aerosol.png)
-- **control_p8_ugwpv1_tempo_aerosol_hail**: ![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo_aerosol_hail.png)
-- **control_ras**: ![](regression_metrics/by_app/walltime/atm/control_ras.png)
-- **control_ras_debug**: ![](regression_metrics/by_app/walltime/atm/control_ras_debug.png)
-- **control_restart_noqr_p8**: ![](regression_metrics/by_app/walltime/atm/control_restart_noqr_p8.png)
-- **control_restart_p8**: ![](regression_metrics/by_app/walltime/atm/control_restart_p8.png)
-- **control_stochy**: ![](regression_metrics/by_app/walltime/atm/control_stochy.png)
-- **control_stochy_debug**: ![](regression_metrics/by_app/walltime/atm/control_stochy_debug.png)
-- **control_stochy_restart**: ![](regression_metrics/by_app/walltime/atm/control_stochy_restart.png)
-- **control_wam**: ![](regression_metrics/by_app/walltime/atm/control_wam.png)
-- **control_wam_debug**: ![](regression_metrics/by_app/walltime/atm/control_wam_debug.png)
-- **control_wrtGauss_netcdf_parallel**: ![](regression_metrics/by_app/walltime/atm/control_wrtGauss_netcdf_parallel.png)
-- **control_wrtGauss_netcdf_parallel_debug**: ![](regression_metrics/by_app/walltime/atm/control_wrtGauss_netcdf_parallel_debug.png)
-- **conus13km_2threads**: ![](regression_metrics/by_app/walltime/atm/conus13km_2threads.png)
-- **conus13km_control**: ![](regression_metrics/by_app/walltime/atm/conus13km_control.png)
-- **conus13km_debug**: ![](regression_metrics/by_app/walltime/atm/conus13km_debug.png)
-- **conus13km_debug_2threads**: ![](regression_metrics/by_app/walltime/atm/conus13km_debug_2threads.png)
-- **conus13km_debug_decomp**: ![](regression_metrics/by_app/walltime/atm/conus13km_debug_decomp.png)
-- **conus13km_debug_qr**: ![](regression_metrics/by_app/walltime/atm/conus13km_debug_qr.png)
-- **conus13km_decomp**: ![](regression_metrics/by_app/walltime/atm/conus13km_decomp.png)
-- **conus13km_radar_tten_debug**: ![](regression_metrics/by_app/walltime/atm/conus13km_radar_tten_debug.png)
-- **conus13km_restart**: ![](regression_metrics/by_app/walltime/atm/conus13km_restart.png)
-- **gnv1_c96_no_nest_debug**: ![](regression_metrics/by_app/walltime/atm/gnv1_c96_no_nest_debug.png)
-- **hrrr_c3_debug**: ![](regression_metrics/by_app/walltime/atm/hrrr_c3_debug.png)
-- **hrrr_control**: ![](regression_metrics/by_app/walltime/atm/hrrr_control.png)
-- **hrrr_control_2threads**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_2threads.png)
-- **hrrr_control_2threads_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_2threads_dyn32_phy32.png)
-- **hrrr_control_debug**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_debug.png)
-- **hrrr_control_debug_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_debug_dyn32_phy32.png)
-- **hrrr_control_decomp**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_decomp.png)
-- **hrrr_control_decomp_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_decomp_dyn32_phy32.png)
-- **hrrr_control_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_dyn32_phy32.png)
-- **hrrr_control_noqr**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_noqr.png)
-- **hrrr_control_restart**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_restart.png)
-- **hrrr_control_restart_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_restart_dyn32_phy32.png)
-- **hrrr_control_restart_noqr**: ![](regression_metrics/by_app/walltime/atm/hrrr_control_restart_noqr.png)
-- **hrrr_gf_debug**: ![](regression_metrics/by_app/walltime/atm/hrrr_gf_debug.png)
-- **merra2_hf_thompson**: ![](regression_metrics/by_app/walltime/atm/merra2_hf_thompson.png)
-- **merra2_thompson**: ![](regression_metrics/by_app/walltime/atm/merra2_thompson.png)
-- **pm_ideal_supercell**: ![](regression_metrics/by_app/walltime/atm/pm_ideal_supercell.png)
-- **rap_2threads**: ![](regression_metrics/by_app/walltime/atm/rap_2threads.png)
-- **rap_2threads_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/rap_2threads_dyn32_phy32.png)
-- **rap_cires_ugwp_debug**: ![](regression_metrics/by_app/walltime/atm/rap_cires_ugwp_debug.png)
-- **rap_clm_lake_debug**: ![](regression_metrics/by_app/walltime/atm/rap_clm_lake_debug.png)
-- **rap_control**: ![](regression_metrics/by_app/walltime/atm/rap_control.png)
-- **rap_control_debug**: ![](regression_metrics/by_app/walltime/atm/rap_control_debug.png)
-- **rap_control_debug_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/rap_control_debug_dyn32_phy32.png)
-- **rap_control_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/rap_control_dyn32_phy32.png)
-- **rap_control_dyn64_phy32**: ![](regression_metrics/by_app/walltime/atm/rap_control_dyn64_phy32.png)
-- **rap_control_dyn64_phy32_debug**: ![](regression_metrics/by_app/walltime/atm/rap_control_dyn64_phy32_debug.png)
-- **rap_decomp**: ![](regression_metrics/by_app/walltime/atm/rap_decomp.png)
-- **rap_diag_debug**: ![](regression_metrics/by_app/walltime/atm/rap_diag_debug.png)
-- **rap_flake_debug**: ![](regression_metrics/by_app/walltime/atm/rap_flake_debug.png)
-- **rap_lndp_debug**: ![](regression_metrics/by_app/walltime/atm/rap_lndp_debug.png)
-- **rap_noah_debug**: ![](regression_metrics/by_app/walltime/atm/rap_noah_debug.png)
-- **rap_noah_sfcdiff_cires_ugwp_debug**: ![](regression_metrics/by_app/walltime/atm/rap_noah_sfcdiff_cires_ugwp_debug.png)
-- **rap_progcld_thompson_debug**: ![](regression_metrics/by_app/walltime/atm/rap_progcld_thompson_debug.png)
-- **rap_restart**: ![](regression_metrics/by_app/walltime/atm/rap_restart.png)
-- **rap_restart_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/rap_restart_dyn32_phy32.png)
-- **rap_sfcdiff**: ![](regression_metrics/by_app/walltime/atm/rap_sfcdiff.png)
-- **rap_sfcdiff_debug**: ![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_debug.png)
-- **rap_sfcdiff_decomp**: ![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_decomp.png)
-- **rap_sfcdiff_restart**: ![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_restart.png)
-- **rap_unified_drag_suite_debug**: ![](regression_metrics/by_app/walltime/atm/rap_unified_drag_suite_debug.png)
-- **rap_unified_ugwp_debug**: ![](regression_metrics/by_app/walltime/atm/rap_unified_ugwp_debug.png)
-- **regional_2dwrtdecomp**: ![](regression_metrics/by_app/walltime/atm/regional_2dwrtdecomp.png)
-- **regional_2threads**: ![](regression_metrics/by_app/walltime/atm/regional_2threads.png)
-- **regional_control**: ![](regression_metrics/by_app/walltime/atm/regional_control.png)
-- **regional_control_faster**: ![](regression_metrics/by_app/walltime/atm/regional_control_faster.png)
-- **regional_debug**: ![](regression_metrics/by_app/walltime/atm/regional_debug.png)
-- **regional_decomp**: ![](regression_metrics/by_app/walltime/atm/regional_decomp.png)
-- **regional_netcdf_parallel**: ![](regression_metrics/by_app/walltime/atm/regional_netcdf_parallel.png)
-- **regional_noquilt**: ![](regression_metrics/by_app/walltime/atm/regional_noquilt.png)
-- **regional_restart**: ![](regression_metrics/by_app/walltime/atm/regional_restart.png)
-- **regional_spp_sppt_shum_skeb**: ![](regression_metrics/by_app/walltime/atm/regional_spp_sppt_shum_skeb.png)
-- **regional_spp_sppt_shum_skeb_dyn32_phy32**: ![](regression_metrics/by_app/walltime/atm/regional_spp_sppt_shum_skeb_dyn32_phy32.png)
-- **regional_wofs**: ![](regression_metrics/by_app/walltime/atm/regional_wofs.png)
-- **rrfs_v1beta**: ![](regression_metrics/by_app/walltime/atm/rrfs_v1beta.png)
-- **rrfs_v1nssl**: ![](regression_metrics/by_app/walltime/atm/rrfs_v1nssl.png)
-- **rrfs_v1nssl_nohailnoccn**: ![](regression_metrics/by_app/walltime/atm/rrfs_v1nssl_nohailnoccn.png)
-- **atmwav_control_noaero_p8**: ![](regression_metrics/by_app/walltime/atmw/atmwav_control_noaero_p8.png)
-- **cpld_regional_atm_fbh**: ![](regression_metrics/by_app/walltime/atmf/cpld_regional_atm_fbh.png)
-- **control_p8_atmlnd**: ![](regression_metrics/by_app/walltime/atml/control_p8_atmlnd.png)
-- **control_p8_atmlnd_debug**: ![](regression_metrics/by_app/walltime/atml/control_p8_atmlnd_debug.png)
-- **control_restart_p8_atmlnd**: ![](regression_metrics/by_app/walltime/atml/control_restart_p8_atmlnd.png)
+<details>
+<summary><strong>atm</strong></summary>
+
+![](regression_metrics/by_app/walltime/atm/control_2threads_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid.png)
+![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_CubedSphereGrid_parallel.png)
+![](regression_metrics/by_app/walltime/atm/control_c192.png)
+![](regression_metrics/by_app/walltime/atm/control_c384.png)
+![](regression_metrics/by_app/walltime/atm/control_c384gdas.png)
+![](regression_metrics/by_app/walltime/atm/control_c48.png)
+![](regression_metrics/by_app/walltime/atm/control_c48.v2.sfc.png)
+![](regression_metrics/by_app/walltime/atm/control_c48_lnd_iau.png)
+![](regression_metrics/by_app/walltime/atm/control_csawmg.png)
+![](regression_metrics/by_app/walltime/atm/control_csawmg_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_debug_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_decomp_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_diag_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_flake.png)
+![](regression_metrics/by_app/walltime/atm/control_iovr4.png)
+![](regression_metrics/by_app/walltime/atm/control_iovr4_gfdlmpv3.png)
+![](regression_metrics/by_app/walltime/atm/control_iovr5.png)
+![](regression_metrics/by_app/walltime/atm/control_latlon.png)
+![](regression_metrics/by_app/walltime/atm/control_lndp.png)
+![](regression_metrics/by_app/walltime/atm/control_lndp_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_noqr_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_p8.v2.sfc.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_faster.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_lndp.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_mynn.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_rrtmgp.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo_aerosol.png)
+![](regression_metrics/by_app/walltime/atm/control_p8_ugwpv1_tempo_aerosol_hail.png)
+![](regression_metrics/by_app/walltime/atm/control_ras.png)
+![](regression_metrics/by_app/walltime/atm/control_ras_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_restart_noqr_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_restart_p8.png)
+![](regression_metrics/by_app/walltime/atm/control_stochy.png)
+![](regression_metrics/by_app/walltime/atm/control_stochy_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_stochy_restart.png)
+![](regression_metrics/by_app/walltime/atm/control_wam.png)
+![](regression_metrics/by_app/walltime/atm/control_wam_debug.png)
+![](regression_metrics/by_app/walltime/atm/control_wrtGauss_netcdf_parallel.png)
+![](regression_metrics/by_app/walltime/atm/control_wrtGauss_netcdf_parallel_debug.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_2threads.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_control.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_debug.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_debug_2threads.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_debug_decomp.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_debug_qr.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_decomp.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_radar_tten_debug.png)
+![](regression_metrics/by_app/walltime/atm/conus13km_restart.png)
+![](regression_metrics/by_app/walltime/atm/gnv1_c96_no_nest_debug.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_c3_debug.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_2threads.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_2threads_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_debug.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_debug_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_decomp.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_decomp_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_noqr.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_restart.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_restart_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_control_restart_noqr.png)
+![](regression_metrics/by_app/walltime/atm/hrrr_gf_debug.png)
+![](regression_metrics/by_app/walltime/atm/merra2_hf_thompson.png)
+![](regression_metrics/by_app/walltime/atm/merra2_thompson.png)
+![](regression_metrics/by_app/walltime/atm/pm_ideal_supercell.png)
+![](regression_metrics/by_app/walltime/atm/rap_2threads.png)
+![](regression_metrics/by_app/walltime/atm/rap_2threads_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/rap_cires_ugwp_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_clm_lake_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_control.png)
+![](regression_metrics/by_app/walltime/atm/rap_control_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_control_debug_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/rap_control_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/rap_control_dyn64_phy32.png)
+![](regression_metrics/by_app/walltime/atm/rap_control_dyn64_phy32_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_decomp.png)
+![](regression_metrics/by_app/walltime/atm/rap_diag_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_flake_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_lndp_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_noah_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_noah_sfcdiff_cires_ugwp_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_progcld_thompson_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_restart.png)
+![](regression_metrics/by_app/walltime/atm/rap_restart_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/rap_sfcdiff.png)
+![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_decomp.png)
+![](regression_metrics/by_app/walltime/atm/rap_sfcdiff_restart.png)
+![](regression_metrics/by_app/walltime/atm/rap_unified_drag_suite_debug.png)
+![](regression_metrics/by_app/walltime/atm/rap_unified_ugwp_debug.png)
+![](regression_metrics/by_app/walltime/atm/regional_2dwrtdecomp.png)
+![](regression_metrics/by_app/walltime/atm/regional_2threads.png)
+![](regression_metrics/by_app/walltime/atm/regional_control.png)
+![](regression_metrics/by_app/walltime/atm/regional_control_faster.png)
+![](regression_metrics/by_app/walltime/atm/regional_debug.png)
+![](regression_metrics/by_app/walltime/atm/regional_decomp.png)
+![](regression_metrics/by_app/walltime/atm/regional_netcdf_parallel.png)
+![](regression_metrics/by_app/walltime/atm/regional_noquilt.png)
+![](regression_metrics/by_app/walltime/atm/regional_restart.png)
+![](regression_metrics/by_app/walltime/atm/regional_spp_sppt_shum_skeb.png)
+![](regression_metrics/by_app/walltime/atm/regional_spp_sppt_shum_skeb_dyn32_phy32.png)
+![](regression_metrics/by_app/walltime/atm/regional_wofs.png)
+![](regression_metrics/by_app/walltime/atm/rrfs_v1beta.png)
+![](regression_metrics/by_app/walltime/atm/rrfs_v1nssl.png)
+![](regression_metrics/by_app/walltime/atm/rrfs_v1nssl_nohailnoccn.png)
+
+</details>
+
+<details>
+<summary><strong>atm_ds2s</strong></summary>
+
+![](regression_metrics/by_app/walltime/atm_ds2s/atm_ds2s_docn_dice.png)
+
+</details>
+
+<details>
+<summary><strong>atm_ds2s-pcice</strong></summary>
+
+![](regression_metrics/by_app/walltime/atm_ds2s-pcice/atm_ds2s_docn_pcice.png)
+
+</details>
+
+<details>
+<summary><strong>atmaero</strong></summary>
+
+![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8.png)
+![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8_rad.png)
+![](regression_metrics/by_app/walltime/atmaero/atmaero_control_p8_rad_micro.png)
+
+</details>
+
+<details>
+<summary><strong>atmaq</strong></summary>
+
+![](regression_metrics/by_app/walltime/atmaq/regional_atmaq.png)
+![](regression_metrics/by_app/walltime/atmaq/regional_atmaq_canopy.png)
+![](regression_metrics/by_app/walltime/atmaq/regional_atmaq_debug.png)
+
+</details>
+
+<details>
+<summary><strong>atmf</strong></summary>
+
+![](regression_metrics/by_app/walltime/atmf/cpld_regional_atm_fbh.png)
+
+</details>
+
+<details>
+<summary><strong>atml</strong></summary>
+
+![](regression_metrics/by_app/walltime/atml/control_p8_atmlnd.png)
+![](regression_metrics/by_app/walltime/atml/control_p8_atmlnd_debug.png)
+![](regression_metrics/by_app/walltime/atml/control_restart_p8_atmlnd.png)
+
+</details>
+
+<details>
+<summary><strong>atmmpas</strong></summary>
+
+![](regression_metrics/by_app/walltime/atmmpas/control_gfs_mpas.png)
+
+</details>
+
+<details>
+<summary><strong>atmw</strong></summary>
+
+![](regression_metrics/by_app/walltime/atmw/atmwav_control_noaero_p8.png)
+
+</details>
+
+<details>
+<summary><strong>hafs-all</strong></summary>
+
+![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_datm_cdeps.png)
+![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_docn.png)
+![](regression_metrics/by_app/walltime/hafs-all/hafs_regional_docn_oisst.png)
+
+</details>
+
+<details>
+<summary><strong>hafs-mom6w</strong></summary>
+
+![](regression_metrics/by_app/walltime/hafs-mom6w/hafs_regional_storm_following_1nest_atm_ocn_wav_mom6.png)
+
+</details>
+
+<details>
+<summary><strong>hafsw</strong></summary>
+
+![](regression_metrics/by_app/walltime/hafsw/gnv1_nested.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_global_1nest_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_global_multiple_4nests_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_global_storm_following_1nest_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_1nest_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_gfdlmpv3.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_ocn.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_ocn_wav.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_thompson_gfdlsf.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_atm_wav.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_specified_moving_1nest_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_debug.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_inline.png)
+![](regression_metrics/by_app/walltime/hafsw/hafs_regional_telescopic_2nests_atm.png)
+
+</details>
+
+<details>
+<summary><strong>lnd</strong></summary>
+
+![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_era5.png)
+![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_era5_rst.png)
+![](regression_metrics/by_app/walltime/lnd/datm_cdeps_lnd_gswp3.png)
+
+</details>
+
+<details>
+<summary><strong>lnd-lm4</strong></summary>
+
+![](regression_metrics/by_app/walltime/lnd-lm4/datm_cdeps_lm4_gswp3.png)
+![](regression_metrics/by_app/walltime/lnd-lm4/datm_cdeps_lm4_gswp3_rst.png)
+
+</details>
+
+<details>
+<summary><strong>ng-godas</strong></summary>
+
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_3072x1536_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_bulk_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_bulk_gefs.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_ciceC_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_cfsr_faster.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_control_gefs.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_debug_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_gfs.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_iau_gefs.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_multiple_files_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_mx025_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_mx025_gefs.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_restart_cfsr.png)
+![](regression_metrics/by_app/walltime/ng-godas/datm_cdeps_stochy_gefs.png)
+
+</details>
+
+<details>
+<summary><strong>s2s</strong></summary>
+
+![](regression_metrics/by_app/walltime/s2s/cpld_control_noaero_p8_agrid.png)
+![](regression_metrics/by_app/walltime/s2s/cpld_control_nowave_noaero_p8.png)
+
+</details>
+
+<details>
+<summary><strong>s2sw</strong></summary>
+
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_c12_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_c24_5deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_c24_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_c48_5deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_noaero_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_nowave_noaero_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_control_pdlib_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_debug_noaero_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_debug_pdlib_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_mpi_pdlib_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c12_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c24_5deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c24_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_restart_c48_5deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_restart_pdlib_p8.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c12_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c24_5deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c24_9deg.png)
+![](regression_metrics/by_app/walltime/s2sw/cpld_warmstart_c48_5deg.png)
+
+</details>
+
+<details>
+<summary><strong>s2swa</strong></summary>
+
+![](regression_metrics/by_app/walltime/s2swa/cpld_2threads_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_c192_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_ciceC_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_gefs.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_gfsv17.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_gfsv17_iau.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8.v2.sfc.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8_faster.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_p8_mixedmode.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_qr_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_control_sfs.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_dcp_gefs.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_debug_gfsv17.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_debug_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_decomp_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_mpi_gfsv17.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_mpi_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_c192_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gefs.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gfsv17.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_gfsv17_iau.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_p8.png)
+![](regression_metrics/by_app/walltime/s2swa/cpld_restart_qr_p8.png)
+
+</details>
+
+<details>
+<summary><strong>s2swal</strong></summary>
+
+![](regression_metrics/by_app/walltime/s2swal/cpld_control_p8_lnd.png)
+![](regression_metrics/by_app/walltime/s2swal/cpld_restart_p8_lnd.png)
+![](regression_metrics/by_app/walltime/s2swal/cpld_s2sa_p8.png)
+
+</details>
 
 ### 📈 Memsize
-- **datm_cdeps_3072x1536_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_3072x1536_cfsr_memory.png)
-- **datm_cdeps_bulk_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_bulk_cfsr_memory.png)
-- **datm_cdeps_bulk_gefs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_bulk_gefs_memory.png)
-- **datm_cdeps_ciceC_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_ciceC_cfsr_memory.png)
-- **datm_cdeps_control_cfsr_faster_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_cfsr_faster_memory.png)
-- **datm_cdeps_control_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_cfsr_memory.png)
-- **datm_cdeps_control_gefs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_gefs_memory.png)
-- **datm_cdeps_debug_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_debug_cfsr_memory.png)
-- **datm_cdeps_gfs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_gfs_memory.png)
-- **datm_cdeps_iau_gefs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_iau_gefs_memory.png)
-- **datm_cdeps_multiple_files_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_multiple_files_cfsr_memory.png)
-- **datm_cdeps_mx025_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_mx025_cfsr_memory.png)
-- **datm_cdeps_mx025_gefs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_mx025_gefs_memory.png)
-- **datm_cdeps_restart_cfsr_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_restart_cfsr_memory.png)
-- **datm_cdeps_stochy_gefs_memory**: ![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_stochy_gefs_memory.png)
-- **gnv1_nested_memory**: ![](regression_metrics/by_app/memsize/hafsw/gnv1_nested_memory.png)
-- **hafs_global_1nest_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_global_1nest_atm_memory.png)
-- **hafs_global_multiple_4nests_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_global_multiple_4nests_atm_memory.png)
-- **hafs_global_storm_following_1nest_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_global_storm_following_1nest_atm_memory.png)
-- **hafs_regional_1nest_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_1nest_atm_memory.png)
-- **hafs_regional_atm_gfdlmpv3_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_gfdlmpv3_memory.png)
-- **hafs_regional_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_memory.png)
-- **hafs_regional_atm_ocn_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_ocn_memory.png)
-- **hafs_regional_atm_ocn_wav_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_ocn_wav_memory.png)
-- **hafs_regional_atm_thompson_gfdlsf_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_thompson_gfdlsf_memory.png)
-- **hafs_regional_atm_wav_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_wav_memory.png)
-- **hafs_regional_specified_moving_1nest_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_specified_moving_1nest_atm_memory.png)
-- **hafs_regional_storm_following_1nest_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_memory.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_debug_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_debug_memory.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_memory.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav_inline_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_inline_memory.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_memory.png)
-- **hafs_regional_telescopic_2nests_atm_memory**: ![](regression_metrics/by_app/memsize/hafsw/hafs_regional_telescopic_2nests_atm_memory.png)
-- **hafs_regional_storm_following_1nest_atm_ocn_wav_mom6_memory**: ![](regression_metrics/by_app/memsize/hafs-mom6w/hafs_regional_storm_following_1nest_atm_ocn_wav_mom6_memory.png)
-- **atm_ds2s_docn_dice_memory**: ![](regression_metrics/by_app/memsize/atm_ds2s/atm_ds2s_docn_dice_memory.png)
-- **hafs_regional_datm_cdeps_memory**: ![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_datm_cdeps_memory.png)
-- **hafs_regional_docn_memory**: ![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_docn_memory.png)
-- **hafs_regional_docn_oisst_memory**: ![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_docn_oisst_memory.png)
-- **cpld_control_c12_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_c12_9deg_memory.png)
-- **cpld_control_c24_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_c24_5deg_memory.png)
-- **cpld_control_c24_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_c24_9deg_memory.png)
-- **cpld_control_c48_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_c48_5deg_memory.png)
-- **cpld_control_noaero_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_noaero_p8_memory.png)
-- **cpld_control_nowave_noaero_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_nowave_noaero_p8_memory.png)
-- **cpld_control_pdlib_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_control_pdlib_p8_memory.png)
-- **cpld_debug_noaero_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_debug_noaero_p8_memory.png)
-- **cpld_debug_pdlib_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_debug_pdlib_p8_memory.png)
-- **cpld_mpi_pdlib_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_mpi_pdlib_p8_memory.png)
-- **cpld_restart_c12_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c12_9deg_memory.png)
-- **cpld_restart_c24_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c24_5deg_memory.png)
-- **cpld_restart_c24_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c24_9deg_memory.png)
-- **cpld_restart_c48_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c48_5deg_memory.png)
-- **cpld_restart_pdlib_p8_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_restart_pdlib_p8_memory.png)
-- **cpld_warmstart_c12_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c12_9deg_memory.png)
-- **cpld_warmstart_c24_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c24_5deg_memory.png)
-- **cpld_warmstart_c24_9deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c24_9deg_memory.png)
-- **cpld_warmstart_c48_5deg_memory**: ![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c48_5deg_memory.png)
-- **cpld_2threads_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_2threads_p8_memory.png)
-- **cpld_control_c192_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_c192_p8_memory.png)
-- **cpld_control_ciceC_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_ciceC_p8_memory.png)
-- **cpld_control_gefs_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_gefs_memory.png)
-- **cpld_control_gfsv17_iau_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_gfsv17_iau_memory.png)
-- **cpld_control_gfsv17_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_gfsv17_memory.png)
-- **cpld_control_p8.v2.sfc_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8.v2.sfc_memory.png)
-- **cpld_control_p8_faster_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_faster_memory.png)
-- **cpld_control_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_memory.png)
-- **cpld_control_p8_mixedmode_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_mixedmode_memory.png)
-- **cpld_control_qr_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_qr_p8_memory.png)
-- **cpld_control_sfs_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_control_sfs_memory.png)
-- **cpld_dcp_gefs_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_dcp_gefs_memory.png)
-- **cpld_debug_gfsv17_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_debug_gfsv17_memory.png)
-- **cpld_debug_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_debug_p8_memory.png)
-- **cpld_decomp_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_decomp_p8_memory.png)
-- **cpld_mpi_gfsv17_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_mpi_gfsv17_memory.png)
-- **cpld_mpi_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_mpi_p8_memory.png)
-- **cpld_restart_c192_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_c192_p8_memory.png)
-- **cpld_restart_gefs_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gefs_memory.png)
-- **cpld_restart_gfsv17_iau_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gfsv17_iau_memory.png)
-- **cpld_restart_gfsv17_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gfsv17_memory.png)
-- **cpld_restart_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_p8_memory.png)
-- **cpld_restart_qr_p8_memory**: ![](regression_metrics/by_app/memsize/s2swa/cpld_restart_qr_p8_memory.png)
-- **cpld_control_noaero_p8_agrid_memory**: ![](regression_metrics/by_app/memsize/s2s/cpld_control_noaero_p8_agrid_memory.png)
-- **cpld_control_nowave_noaero_p8_memory**: ![](regression_metrics/by_app/memsize/s2s/cpld_control_nowave_noaero_p8_memory.png)
-- **regional_atmaq_canopy_memory**: ![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_canopy_memory.png)
-- **regional_atmaq_debug_memory**: ![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_debug_memory.png)
-- **regional_atmaq_memory**: ![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_memory.png)
-- **datm_cdeps_lnd_era5_memory**: ![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_era5_memory.png)
-- **datm_cdeps_lnd_era5_rst_memory**: ![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_era5_rst_memory.png)
-- **datm_cdeps_lnd_gswp3_memory**: ![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_gswp3_memory.png)
-- **control_gfs_mpas_memory**: ![](regression_metrics/by_app/memsize/atmmpas/control_gfs_mpas_memory.png)
-- **atm_ds2s_docn_pcice_memory**: ![](regression_metrics/by_app/memsize/atm_ds2s-pcice/atm_ds2s_docn_pcice_memory.png)
-- **cpld_control_p8_lnd_memory**: ![](regression_metrics/by_app/memsize/s2swal/cpld_control_p8_lnd_memory.png)
-- **cpld_restart_p8_lnd_memory**: ![](regression_metrics/by_app/memsize/s2swal/cpld_restart_p8_lnd_memory.png)
-- **cpld_s2sa_p8_memory**: ![](regression_metrics/by_app/memsize/s2swal/cpld_s2sa_p8_memory.png)
-- **datm_cdeps_lm4_gswp3_memory**: ![](regression_metrics/by_app/memsize/lnd-lm4/datm_cdeps_lm4_gswp3_memory.png)
-- **datm_cdeps_lm4_gswp3_rst_memory**: ![](regression_metrics/by_app/memsize/lnd-lm4/datm_cdeps_lm4_gswp3_rst_memory.png)
-- **atmaero_control_p8_memory**: ![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_memory.png)
-- **atmaero_control_p8_rad_memory**: ![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_rad_memory.png)
-- **atmaero_control_p8_rad_micro_memory**: ![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_rad_micro_memory.png)
-- **control_2threads_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_2threads_p8_memory.png)
-- **control_CubedSphereGrid_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_debug_memory.png)
-- **control_CubedSphereGrid_memory**: ![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_memory.png)
-- **control_CubedSphereGrid_parallel_memory**: ![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_parallel_memory.png)
-- **control_c192_memory**: ![](regression_metrics/by_app/memsize/atm/control_c192_memory.png)
-- **control_c384_memory**: ![](regression_metrics/by_app/memsize/atm/control_c384_memory.png)
-- **control_c384gdas_memory**: ![](regression_metrics/by_app/memsize/atm/control_c384gdas_memory.png)
-- **control_c48.v2.sfc_memory**: ![](regression_metrics/by_app/memsize/atm/control_c48.v2.sfc_memory.png)
-- **control_c48_lnd_iau_memory**: ![](regression_metrics/by_app/memsize/atm/control_c48_lnd_iau_memory.png)
-- **control_c48_memory**: ![](regression_metrics/by_app/memsize/atm/control_c48_memory.png)
-- **control_csawmg_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_csawmg_debug_memory.png)
-- **control_csawmg_memory**: ![](regression_metrics/by_app/memsize/atm/control_csawmg_memory.png)
-- **control_debug_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_debug_p8_memory.png)
-- **control_decomp_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_decomp_p8_memory.png)
-- **control_diag_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_diag_debug_memory.png)
-- **control_flake_memory**: ![](regression_metrics/by_app/memsize/atm/control_flake_memory.png)
-- **control_iovr4_gfdlmpv3_memory**: ![](regression_metrics/by_app/memsize/atm/control_iovr4_gfdlmpv3_memory.png)
-- **control_iovr4_memory**: ![](regression_metrics/by_app/memsize/atm/control_iovr4_memory.png)
-- **control_iovr5_memory**: ![](regression_metrics/by_app/memsize/atm/control_iovr5_memory.png)
-- **control_latlon_memory**: ![](regression_metrics/by_app/memsize/atm/control_latlon_memory.png)
-- **control_lndp_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_lndp_debug_memory.png)
-- **control_lndp_memory**: ![](regression_metrics/by_app/memsize/atm/control_lndp_memory.png)
-- **control_noqr_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_noqr_p8_memory.png)
-- **control_p8.v2.sfc_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8.v2.sfc_memory.png)
-- **control_p8_faster_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_faster_memory.png)
-- **control_p8_lndp_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_lndp_memory.png)
-- **control_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_memory.png)
-- **control_p8_mynn_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_mynn_memory.png)
-- **control_p8_rrtmgp_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_rrtmgp_memory.png)
-- **control_p8_ugwpv1_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_memory.png)
-- **control_p8_ugwpv1_tempo_aerosol_hail_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_aerosol_hail_memory.png)
-- **control_p8_ugwpv1_tempo_aerosol_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_aerosol_memory.png)
-- **control_p8_ugwpv1_tempo_memory**: ![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_memory.png)
-- **control_ras_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_ras_debug_memory.png)
-- **control_ras_memory**: ![](regression_metrics/by_app/memsize/atm/control_ras_memory.png)
-- **control_restart_noqr_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_restart_noqr_p8_memory.png)
-- **control_restart_p8_memory**: ![](regression_metrics/by_app/memsize/atm/control_restart_p8_memory.png)
-- **control_stochy_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_stochy_debug_memory.png)
-- **control_stochy_memory**: ![](regression_metrics/by_app/memsize/atm/control_stochy_memory.png)
-- **control_stochy_restart_memory**: ![](regression_metrics/by_app/memsize/atm/control_stochy_restart_memory.png)
-- **control_wam_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_wam_debug_memory.png)
-- **control_wam_memory**: ![](regression_metrics/by_app/memsize/atm/control_wam_memory.png)
-- **control_wrtGauss_netcdf_parallel_debug_memory**: ![](regression_metrics/by_app/memsize/atm/control_wrtGauss_netcdf_parallel_debug_memory.png)
-- **control_wrtGauss_netcdf_parallel_memory**: ![](regression_metrics/by_app/memsize/atm/control_wrtGauss_netcdf_parallel_memory.png)
-- **conus13km_2threads_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_2threads_memory.png)
-- **conus13km_control_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_control_memory.png)
-- **conus13km_debug_2threads_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_debug_2threads_memory.png)
-- **conus13km_debug_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_debug_decomp_memory.png)
-- **conus13km_debug_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_debug_memory.png)
-- **conus13km_debug_qr_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_debug_qr_memory.png)
-- **conus13km_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_decomp_memory.png)
-- **conus13km_radar_tten_debug_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_radar_tten_debug_memory.png)
-- **conus13km_restart_memory**: ![](regression_metrics/by_app/memsize/atm/conus13km_restart_memory.png)
-- **gnv1_c96_no_nest_debug_memory**: ![](regression_metrics/by_app/memsize/atm/gnv1_c96_no_nest_debug_memory.png)
-- **hrrr_c3_debug_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_c3_debug_memory.png)
-- **hrrr_control_2threads_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_2threads_dyn32_phy32_memory.png)
-- **hrrr_control_2threads_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_2threads_memory.png)
-- **hrrr_control_debug_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_debug_dyn32_phy32_memory.png)
-- **hrrr_control_debug_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_debug_memory.png)
-- **hrrr_control_decomp_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_decomp_dyn32_phy32_memory.png)
-- **hrrr_control_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_decomp_memory.png)
-- **hrrr_control_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_dyn32_phy32_memory.png)
-- **hrrr_control_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_memory.png)
-- **hrrr_control_noqr_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_noqr_memory.png)
-- **hrrr_control_restart_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_dyn32_phy32_memory.png)
-- **hrrr_control_restart_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_memory.png)
-- **hrrr_control_restart_noqr_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_noqr_memory.png)
-- **hrrr_gf_debug_memory**: ![](regression_metrics/by_app/memsize/atm/hrrr_gf_debug_memory.png)
-- **merra2_hf_thompson_memory**: ![](regression_metrics/by_app/memsize/atm/merra2_hf_thompson_memory.png)
-- **merra2_thompson_memory**: ![](regression_metrics/by_app/memsize/atm/merra2_thompson_memory.png)
-- **pm_ideal_supercell_memory**: ![](regression_metrics/by_app/memsize/atm/pm_ideal_supercell_memory.png)
-- **rap_2threads_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/rap_2threads_dyn32_phy32_memory.png)
-- **rap_2threads_memory**: ![](regression_metrics/by_app/memsize/atm/rap_2threads_memory.png)
-- **rap_cires_ugwp_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_cires_ugwp_debug_memory.png)
-- **rap_clm_lake_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_clm_lake_debug_memory.png)
-- **rap_control_debug_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_debug_dyn32_phy32_memory.png)
-- **rap_control_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_debug_memory.png)
-- **rap_control_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_dyn32_phy32_memory.png)
-- **rap_control_dyn64_phy32_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_dyn64_phy32_debug_memory.png)
-- **rap_control_dyn64_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_dyn64_phy32_memory.png)
-- **rap_control_memory**: ![](regression_metrics/by_app/memsize/atm/rap_control_memory.png)
-- **rap_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/rap_decomp_memory.png)
-- **rap_diag_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_diag_debug_memory.png)
-- **rap_flake_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_flake_debug_memory.png)
-- **rap_lndp_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_lndp_debug_memory.png)
-- **rap_noah_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_noah_debug_memory.png)
-- **rap_noah_sfcdiff_cires_ugwp_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_noah_sfcdiff_cires_ugwp_debug_memory.png)
-- **rap_progcld_thompson_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_progcld_thompson_debug_memory.png)
-- **rap_restart_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/rap_restart_dyn32_phy32_memory.png)
-- **rap_restart_memory**: ![](regression_metrics/by_app/memsize/atm/rap_restart_memory.png)
-- **rap_sfcdiff_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_debug_memory.png)
-- **rap_sfcdiff_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_decomp_memory.png)
-- **rap_sfcdiff_memory**: ![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_memory.png)
-- **rap_sfcdiff_restart_memory**: ![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_restart_memory.png)
-- **rap_unified_drag_suite_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_unified_drag_suite_debug_memory.png)
-- **rap_unified_ugwp_debug_memory**: ![](regression_metrics/by_app/memsize/atm/rap_unified_ugwp_debug_memory.png)
-- **regional_2dwrtdecomp_memory**: ![](regression_metrics/by_app/memsize/atm/regional_2dwrtdecomp_memory.png)
-- **regional_2threads_memory**: ![](regression_metrics/by_app/memsize/atm/regional_2threads_memory.png)
-- **regional_control_faster_memory**: ![](regression_metrics/by_app/memsize/atm/regional_control_faster_memory.png)
-- **regional_control_memory**: ![](regression_metrics/by_app/memsize/atm/regional_control_memory.png)
-- **regional_debug_memory**: ![](regression_metrics/by_app/memsize/atm/regional_debug_memory.png)
-- **regional_decomp_memory**: ![](regression_metrics/by_app/memsize/atm/regional_decomp_memory.png)
-- **regional_netcdf_parallel_memory**: ![](regression_metrics/by_app/memsize/atm/regional_netcdf_parallel_memory.png)
-- **regional_noquilt_memory**: ![](regression_metrics/by_app/memsize/atm/regional_noquilt_memory.png)
-- **regional_restart_memory**: ![](regression_metrics/by_app/memsize/atm/regional_restart_memory.png)
-- **regional_spp_sppt_shum_skeb_dyn32_phy32_memory**: ![](regression_metrics/by_app/memsize/atm/regional_spp_sppt_shum_skeb_dyn32_phy32_memory.png)
-- **regional_spp_sppt_shum_skeb_memory**: ![](regression_metrics/by_app/memsize/atm/regional_spp_sppt_shum_skeb_memory.png)
-- **regional_wofs_memory**: ![](regression_metrics/by_app/memsize/atm/regional_wofs_memory.png)
-- **rrfs_v1beta_memory**: ![](regression_metrics/by_app/memsize/atm/rrfs_v1beta_memory.png)
-- **rrfs_v1nssl_memory**: ![](regression_metrics/by_app/memsize/atm/rrfs_v1nssl_memory.png)
-- **rrfs_v1nssl_nohailnoccn_memory**: ![](regression_metrics/by_app/memsize/atm/rrfs_v1nssl_nohailnoccn_memory.png)
-- **atmwav_control_noaero_p8_memory**: ![](regression_metrics/by_app/memsize/atmw/atmwav_control_noaero_p8_memory.png)
-- **cpld_regional_atm_fbh_memory**: ![](regression_metrics/by_app/memsize/atmf/cpld_regional_atm_fbh_memory.png)
-- **control_p8_atmlnd_debug_memory**: ![](regression_metrics/by_app/memsize/atml/control_p8_atmlnd_debug_memory.png)
-- **control_p8_atmlnd_memory**: ![](regression_metrics/by_app/memsize/atml/control_p8_atmlnd_memory.png)
-- **control_restart_p8_atmlnd_memory**: ![](regression_metrics/by_app/memsize/atml/control_restart_p8_atmlnd_memory.png)
+<details>
+<summary><strong>atm</strong></summary>
+
+![](regression_metrics/by_app/memsize/atm/control_2threads_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_CubedSphereGrid_parallel_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c192_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c384_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c384gdas_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c48.v2.sfc_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c48_lnd_iau_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_c48_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_csawmg_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_csawmg_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_debug_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_decomp_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_diag_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_flake_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_iovr4_gfdlmpv3_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_iovr4_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_iovr5_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_latlon_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_lndp_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_lndp_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_noqr_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8.v2.sfc_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_faster_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_lndp_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_mynn_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_rrtmgp_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_aerosol_hail_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_aerosol_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_p8_ugwpv1_tempo_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_ras_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_ras_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_restart_noqr_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_restart_p8_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_stochy_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_stochy_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_stochy_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_wam_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_wam_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_wrtGauss_netcdf_parallel_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/control_wrtGauss_netcdf_parallel_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_2threads_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_control_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_debug_2threads_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_debug_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_debug_qr_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_radar_tten_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/conus13km_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/gnv1_c96_no_nest_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_c3_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_2threads_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_2threads_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_debug_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_decomp_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_noqr_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_control_restart_noqr_memory.png)
+![](regression_metrics/by_app/memsize/atm/hrrr_gf_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/merra2_hf_thompson_memory.png)
+![](regression_metrics/by_app/memsize/atm/merra2_thompson_memory.png)
+![](regression_metrics/by_app/memsize/atm/pm_ideal_supercell_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_2threads_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_2threads_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_cires_ugwp_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_clm_lake_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_debug_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_dyn64_phy32_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_dyn64_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_control_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_diag_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_flake_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_lndp_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_noah_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_noah_sfcdiff_cires_ugwp_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_progcld_thompson_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_restart_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_sfcdiff_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_unified_drag_suite_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/rap_unified_ugwp_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_2dwrtdecomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_2threads_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_control_faster_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_control_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_debug_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_decomp_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_netcdf_parallel_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_noquilt_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_restart_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_spp_sppt_shum_skeb_dyn32_phy32_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_spp_sppt_shum_skeb_memory.png)
+![](regression_metrics/by_app/memsize/atm/regional_wofs_memory.png)
+![](regression_metrics/by_app/memsize/atm/rrfs_v1beta_memory.png)
+![](regression_metrics/by_app/memsize/atm/rrfs_v1nssl_memory.png)
+![](regression_metrics/by_app/memsize/atm/rrfs_v1nssl_nohailnoccn_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atm_ds2s</strong></summary>
+
+![](regression_metrics/by_app/memsize/atm_ds2s/atm_ds2s_docn_dice_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atm_ds2s-pcice</strong></summary>
+
+![](regression_metrics/by_app/memsize/atm_ds2s-pcice/atm_ds2s_docn_pcice_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atmaero</strong></summary>
+
+![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_memory.png)
+![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_rad_memory.png)
+![](regression_metrics/by_app/memsize/atmaero/atmaero_control_p8_rad_micro_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atmaq</strong></summary>
+
+![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_canopy_memory.png)
+![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_debug_memory.png)
+![](regression_metrics/by_app/memsize/atmaq/regional_atmaq_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atmf</strong></summary>
+
+![](regression_metrics/by_app/memsize/atmf/cpld_regional_atm_fbh_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atml</strong></summary>
+
+![](regression_metrics/by_app/memsize/atml/control_p8_atmlnd_debug_memory.png)
+![](regression_metrics/by_app/memsize/atml/control_p8_atmlnd_memory.png)
+![](regression_metrics/by_app/memsize/atml/control_restart_p8_atmlnd_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atmmpas</strong></summary>
+
+![](regression_metrics/by_app/memsize/atmmpas/control_gfs_mpas_memory.png)
+
+</details>
+
+<details>
+<summary><strong>atmw</strong></summary>
+
+![](regression_metrics/by_app/memsize/atmw/atmwav_control_noaero_p8_memory.png)
+
+</details>
+
+<details>
+<summary><strong>hafs-all</strong></summary>
+
+![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_datm_cdeps_memory.png)
+![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_docn_memory.png)
+![](regression_metrics/by_app/memsize/hafs-all/hafs_regional_docn_oisst_memory.png)
+
+</details>
+
+<details>
+<summary><strong>hafs-mom6w</strong></summary>
+
+![](regression_metrics/by_app/memsize/hafs-mom6w/hafs_regional_storm_following_1nest_atm_ocn_wav_mom6_memory.png)
+
+</details>
+
+<details>
+<summary><strong>hafsw</strong></summary>
+
+![](regression_metrics/by_app/memsize/hafsw/gnv1_nested_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_global_1nest_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_global_multiple_4nests_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_global_storm_following_1nest_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_1nest_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_gfdlmpv3_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_ocn_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_ocn_wav_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_thompson_gfdlsf_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_atm_wav_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_specified_moving_1nest_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_debug_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_inline_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_storm_following_1nest_atm_ocn_wav_memory.png)
+![](regression_metrics/by_app/memsize/hafsw/hafs_regional_telescopic_2nests_atm_memory.png)
+
+</details>
+
+<details>
+<summary><strong>lnd</strong></summary>
+
+![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_era5_memory.png)
+![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_era5_rst_memory.png)
+![](regression_metrics/by_app/memsize/lnd/datm_cdeps_lnd_gswp3_memory.png)
+
+</details>
+
+<details>
+<summary><strong>lnd-lm4</strong></summary>
+
+![](regression_metrics/by_app/memsize/lnd-lm4/datm_cdeps_lm4_gswp3_memory.png)
+![](regression_metrics/by_app/memsize/lnd-lm4/datm_cdeps_lm4_gswp3_rst_memory.png)
+
+</details>
+
+<details>
+<summary><strong>ng-godas</strong></summary>
+
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_3072x1536_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_bulk_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_bulk_gefs_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_ciceC_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_cfsr_faster_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_control_gefs_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_debug_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_gfs_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_iau_gefs_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_multiple_files_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_mx025_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_mx025_gefs_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_restart_cfsr_memory.png)
+![](regression_metrics/by_app/memsize/ng-godas/datm_cdeps_stochy_gefs_memory.png)
+
+</details>
+
+<details>
+<summary><strong>s2s</strong></summary>
+
+![](regression_metrics/by_app/memsize/s2s/cpld_control_noaero_p8_agrid_memory.png)
+![](regression_metrics/by_app/memsize/s2s/cpld_control_nowave_noaero_p8_memory.png)
+
+</details>
+
+<details>
+<summary><strong>s2sw</strong></summary>
+
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_c12_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_c24_5deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_c24_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_c48_5deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_noaero_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_nowave_noaero_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_control_pdlib_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_debug_noaero_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_debug_pdlib_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_mpi_pdlib_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c12_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c24_5deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c24_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_restart_c48_5deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_restart_pdlib_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c12_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c24_5deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c24_9deg_memory.png)
+![](regression_metrics/by_app/memsize/s2sw/cpld_warmstart_c48_5deg_memory.png)
+
+</details>
+
+<details>
+<summary><strong>s2swa</strong></summary>
+
+![](regression_metrics/by_app/memsize/s2swa/cpld_2threads_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_c192_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_ciceC_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_gefs_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_gfsv17_iau_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_gfsv17_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8.v2.sfc_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_faster_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_p8_mixedmode_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_qr_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_control_sfs_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_dcp_gefs_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_debug_gfsv17_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_debug_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_decomp_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_mpi_gfsv17_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_mpi_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_c192_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gefs_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gfsv17_iau_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_gfsv17_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_p8_memory.png)
+![](regression_metrics/by_app/memsize/s2swa/cpld_restart_qr_p8_memory.png)
+
+</details>
+
+<details>
+<summary><strong>s2swal</strong></summary>
+
+![](regression_metrics/by_app/memsize/s2swal/cpld_control_p8_lnd_memory.png)
+![](regression_metrics/by_app/memsize/s2swal/cpld_restart_p8_lnd_memory.png)
+![](regression_metrics/by_app/memsize/s2swal/cpld_s2sa_p8_memory.png)
+
+</details>
