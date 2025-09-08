@@ -2,13 +2,13 @@ Welcome to the ufs-wm-metrics wiki! This page hosts visual summaries of core-hou
 
 🔍 What You'll Find Here
 
-Per-app performance trends across recent commits
+- Per-app performance trends across recent commits
 
-Core-hour and memory usage visualized for quick comparison
+- Core-hour and memory usage visualized for quick comparison
 
-Chronological hash progression (left to right) for intuitive tracking
+- Chronological hash progression (left to right) for intuitive tracking
 
-Automated updates ensure metrics stay current with develop branch
+- Automated updates ensure metrics stay current with develop branch
 
 🛠 How It Works
 
