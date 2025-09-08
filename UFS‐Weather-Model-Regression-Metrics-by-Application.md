@@ -20,7 +20,7 @@ This page hosts visual summaries of core-hour and memory usage metrics for each 
 * Generates PNG plots stored in results/by_app/ and mirrored here
 
 📁 Folder Structure
-Code
+* Code
 regression_metrics/
 └── by_app/
     ├── cpld_s2s.png
