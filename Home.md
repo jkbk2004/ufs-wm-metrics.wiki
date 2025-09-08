@@ -12,17 +12,17 @@ Welcome to the ufs-wm-metrics wiki! This page hosts visual summaries of core-hou
 
 🛠 How It Works
 
-Metrics are extracted from logs using dump_all_apps_core_mem.py, which:
+- Metrics are extracted from logs using dump_all_apps_core_mem.py, which:
 
-Sanitizes malformed entries (e.g., missing quotes, oversized memory values)
+- Sanitizes malformed entries (e.g., missing quotes, oversized memory values)
 
-Parses core-hour and memory usage per test
+- Parses core-hour and memory usage per test
 
-Generates PNG plots stored in results/by_app/ and mirrored here
+- Generates PNG plots stored in results/by_app/ and mirrored here
 
 📁 Regression Metrics by App
 Plots are organized by metric type:
 
-[Walltime Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/walltime)
-[Memory Usage Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/memsize)
+- [Walltime Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/walltime)
+- [Memory Usage Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/memsize)
 Each folder contains PNGs for individual apps, updated automatically.
