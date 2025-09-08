@@ -25,4 +25,4 @@ Plots are organized by metric type:
 
 - [Walltime Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/walltime)
 - [Memory Usage Plots](https://github.com/jkbk2004/ufs-wm-metrics/wiki/regression_metrics/by_app/memsize)
-Each folder contains PNGs for individual apps, updated automatically.
+- Each folder contains PNGs for individual apps, updated automatically.
