@@ -21,9 +21,9 @@ This page hosts visual summaries of core-hour and memory usage metrics for each 
 
 📁 Folder Structure
 * Code
-regression_metrics/
-└── by_app/
-    ├── cpld_s2s.png
-    ├── atm_gfs.png
-    └── ...
+ regression_metrics/
+ └── by_app/
+     ├── cpld_s2s.png
+     ├── atm_gfs.png
+     └── ...
 Each plot corresponds to a specific app and visualizes its resource usage over tim
