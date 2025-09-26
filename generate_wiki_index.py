@@ -4,6 +4,7 @@ import os
 WIKI_ROOT = "."
 METRIC_ROOT = os.path.join(WIKI_ROOT, "regression_metrics", "by_app")
 INDEX_FILE = os.path.join(WIKI_ROOT, "Regression-Metrics-by-App.md")
+SIDEBAR_FILE = os.path.join(WIKI_ROOT, "_Sidebar.md")
 RAW_BASE = "https://raw.githubusercontent.com/wiki/jkbk2004/ufs-wm-metrics/"
 
 def generate_metric_page(metric, app, compiler):
@@ -42,6 +43,38 @@ def generate_index():
     with open(INDEX_FILE, "w") as f:
         f.write("\n".join(lines))
 
+def generate_sidebar():
+    lines = [
+        "## 🏠 Home",
+        "- [UFS-WM Metrics Wiki](Home)",
+        "",
+        "## 📊 Regression Metrics",
+        "- [Index by App](Regression-Metrics-by-App.md)",
+        ""
+    ]
+
+    for metric in ["walltime", "memsize"]:
+        metric_dir = os.path.join(WIKI_ROOT, metric)
+        if not os.path.exists(metric_dir):
+            continue
+
+        lines.append(f"### {metric.upper()}")
+        for app in sorted(os.listdir(metric_dir)):
+            app_path = os.path.join(metric_dir, app)
+            if not os.path.isdir(app_path):
+                continue
+
+            lines.append(f"- **{app.upper()}**")
+            for file in sorted(os.listdir(app_path)):
+                if file.endswith(".md"):
+                    compiler = file.replace(".md", "")
+                    page_path = f"{metric}/{app}/{file}"
+                    lines.append(f"  - [{compiler.upper()}]({page_path})")
+            lines.append("")  # spacing
+
+    with open(SIDEBAR_FILE, "w") as f:
+        f.write("\n".join(lines))
+
 def main():
     if not os.path.exists(METRIC_ROOT):
         raise FileNotFoundError(f"Expected directory not found: {METRIC_ROOT}. Are you running from the wiki repo root?")
@@ -50,6 +83,7 @@ def main():
             for compiler in os.listdir(os.path.join(METRIC_ROOT, metric, app)):
                 generate_metric_page(metric, app, compiler)
     generate_index()
+    generate_sidebar()
 
 if __name__ == "__main__":
     main()
