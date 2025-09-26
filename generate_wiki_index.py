@@ -1,8 +1,10 @@
 import os
 
-WIKI_ROOT = "."  # Run from wiki repo root
+# Run from wiki repo root
+WIKI_ROOT = "."
 METRIC_ROOT = os.path.join(WIKI_ROOT, "regression_metrics", "by_app")
 INDEX_FILE = os.path.join(WIKI_ROOT, "Regression-Metrics-by-App.md")
+RAW_BASE = "https://raw.githubusercontent.com/wiki/jkbk2004/ufs-wm-metrics/"
 
 def generate_metric_page(metric, app, compiler):
     image_dir = os.path.join(METRIC_ROOT, metric, app, compiler)
@@ -14,7 +16,8 @@ def generate_metric_page(metric, app, compiler):
         for img in sorted(os.listdir(image_dir)):
             if img.endswith(".png"):
                 rel_path = os.path.relpath(os.path.join(image_dir, img), WIKI_ROOT)
-                f.write(f"![]({rel_path})\n\n")
+                raw_url = RAW_BASE + rel_path.replace(os.sep, "/")
+                f.write(f"![]({raw_url})\n\n")
 
 def generate_index():
     lines = [
