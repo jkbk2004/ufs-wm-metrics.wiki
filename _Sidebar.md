@@ -6,7 +6,7 @@
 
 ### WALLTIME
 - **ATM**
-  - [GNU](walltime/atm/gnu.md)
+  - [GNU](walltime/atm/gnu)
   - [INTEL](walltime/atm/intel.md)
   - [INTELLLVM](walltime/atm/intelllvm.md)
 
