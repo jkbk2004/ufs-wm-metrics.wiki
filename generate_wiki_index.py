@@ -1,22 +1,31 @@
 import os
 
-# Run from wiki repo root
+# Configuration
 WIKI_ROOT = "."
 METRIC_ROOT = os.path.join(WIKI_ROOT, "regression_metrics", "by_app")
+RESULTS_ROOT = "results/by_app"  # path in main repo
+GITHUB_USER = "jkbk2004"
+GITHUB_REPO = "ufs-wm-metrics"
+GITHUB_BRANCH = "main"
+
 INDEX_FILE = os.path.join(WIKI_ROOT, "Regression-Metrics-by-App.md")
 SIDEBAR_FILE = os.path.join(WIKI_ROOT, "_Sidebar.md")
 
 def generate_metric_page(metric, app, compiler):
-    image_dir = os.path.join(METRIC_ROOT, metric, app, compiler)
+    image_dir = os.path.join(RESULTS_ROOT, metric, app, compiler)
     md_path = os.path.join(WIKI_ROOT, metric, app, f"{compiler}.md")
     os.makedirs(os.path.dirname(md_path), exist_ok=True)
 
     with open(md_path, "w") as f:
         f.write(f"# {compiler.upper()} {metric.capitalize()} Results for {app.upper()}\n\n")
-        for img in sorted(os.listdir(image_dir)):
-            if img.endswith(".png"):
-                wiki_path = f"wiki/regression_metrics/by_app/{metric}/{app}/{compiler}/{img}"
-                f.write(f"![]({wiki_path})\n\n")
+        image_path = os.path.join(image_dir)
+        if os.path.exists(image_path):
+            for img in sorted(os.listdir(image_path)):
+                if img.endswith(".png"):
+                    raw_url = f"https://github.com/{GITHUB_USER}/{GITHUB_REPO}/raw/{GITHUB_BRANCH}/{image_dir}/{img}"
+                    f.write(f"![]({raw_url})\n\n")
+        else:
+            f.write("_No images found in main repo path._\n")
 
 def generate_index():
     lines = [
