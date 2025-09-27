@@ -15,13 +15,8 @@ def generate_metric_page(metric, app, compiler):
         f.write(f"# {compiler.upper()} {metric.capitalize()} Results for {app.upper()}\n\n")
         for img in sorted(os.listdir(image_dir)):
             if img.endswith(".png"):
-                # Correct relative path from .md file to image
-                rel_path = os.path.relpath(
-                    os.path.join(image_dir, img),
-                    os.path.join(WIKI_ROOT, metric, app, compiler + ".md")
-                )
-                #rel_path = os.path.relpath(os.path.join(image_dir, img), os.path.join(WIKI_ROOT, metric, app))
-                f.write(f"![]({rel_path.replace(os.sep, '/')})\n\n")
+                wiki_path = f"wiki/regression_metrics/by_app/{metric}/{app}/{compiler}/{img}"
+                f.write(f"![]({wiki_path})\n\n")
 
 def generate_index():
     lines = [
