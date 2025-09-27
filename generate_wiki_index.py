@@ -1,4 +1,5 @@
 import os
+import shutil
 
 # Configuration
 WIKI_ROOT = "."
@@ -11,13 +12,13 @@ GITHUB_BRANCH = "main"
 INDEX_FILE = os.path.join(WIKI_ROOT, "Regression-Metrics-by-App.md")
 SIDEBAR_FILE = os.path.join(WIKI_ROOT, "_Sidebar.md")
 
-def strip_md(filename):
-    return filename[:-3] if filename.endswith(".md") else filename
+def flatten_name(*parts):
+    return "-".join(parts).replace(".md", "")
 
 def generate_metric_page(metric, app, compiler):
     image_dir = os.path.join(RESULTS_ROOT, metric, app, compiler)
-    md_path = os.path.join(WIKI_ROOT, metric, app, f"{compiler}.md")
-    os.makedirs(os.path.dirname(md_path), exist_ok=True)
+    flat_name = flatten_name(metric, app, compiler)
+    md_path = os.path.join(WIKI_ROOT, f"{flat_name}.md")
 
     with open(md_path, "w") as f:
         f.write(f"# {compiler.upper()} {metric.capitalize()} Results for {app.upper()}\n\n")
@@ -45,12 +46,34 @@ def generate_index():
             lines.append(f"- **{app.upper()}**")
             app_path = os.path.join(metric_path, app)
             for compiler in sorted(os.listdir(app_path)):
-                page_path = f"{metric}/{app}/{strip_md(compiler)}"
-                lines.append(f"  - [{strip_md(compiler).upper()}]({page_path})")
+                flat_name = flatten_name(metric, app, compiler)
+                lines.append(f"  - [{compiler.upper()}]({flat_name})")
             lines.append("")  # spacing
 
     with open(INDEX_FILE, "w") as f:
         f.write("\n".join(lines))
+
+def flatten_existing_wiki_pages(root_folder):
+    flattened = []
+    for metric in ["walltime", "memsize"]:
+        metric_dir = os.path.join(root_folder, metric)
+        if not os.path.exists(metric_dir):
+            continue
+
+        for app in sorted(os.listdir(metric_dir)):
+            app_path = os.path.join(metric_dir, app)
+            if not os.path.isdir(app_path):
+                continue
+
+            for file in sorted(os.listdir(app_path)):
+                if file.endswith(".md"):
+                    compiler = file.replace(".md", "")
+                    src = os.path.join(app_path, file)
+                    dst_name = flatten_name(metric, app, compiler) + ".md"
+                    dst = os.path.join(root_folder, dst_name)
+                    shutil.copyfile(src, dst)
+                    flattened.append((compiler.upper(), dst_name))
+    return flattened
 
 def generate_sidebar():
     lines = [
@@ -63,11 +86,11 @@ def generate_sidebar():
     ]
 
     for metric in ["walltime", "memsize"]:
+        lines.append(f"### {metric.upper()}")
         metric_dir = os.path.join(WIKI_ROOT, metric)
         if not os.path.exists(metric_dir):
             continue
 
-        lines.append(f"### {metric.upper()}")
         for app in sorted(os.listdir(metric_dir)):
             app_path = os.path.join(metric_dir, app)
             if not os.path.isdir(app_path):
@@ -76,9 +99,9 @@ def generate_sidebar():
             lines.append(f"- **{app.upper()}**")
             for file in sorted(os.listdir(app_path)):
                 if file.endswith(".md"):
-                    compiler = strip_md(file)
-                    page_path = f"{metric}/{app}/{compiler}"
-                    lines.append(f"  - [{compiler.upper()}]({page_path})")
+                    compiler = file.replace(".md", "")
+                    flat_name = flatten_name(metric, app, compiler)
+                    lines.append(f"  - [{compiler.upper()}]({flat_name})")
             lines.append("")  # spacing
 
     with open(SIDEBAR_FILE, "w") as f:
@@ -91,6 +114,7 @@ def main():
         for app in os.listdir(os.path.join(METRIC_ROOT, metric)):
             for compiler in os.listdir(os.path.join(METRIC_ROOT, metric, app)):
                 generate_metric_page(metric, app, compiler)
+    flatten_existing_wiki_pages(WIKI_ROOT)
     generate_index()
     generate_sidebar()
 
