@@ -11,6 +11,9 @@ GITHUB_BRANCH = "main"
 INDEX_FILE = os.path.join(WIKI_ROOT, "Regression-Metrics-by-App.md")
 SIDEBAR_FILE = os.path.join(WIKI_ROOT, "_Sidebar.md")
 
+def strip_md(filename):
+    return filename[:-3] if filename.endswith(".md") else filename
+
 def generate_metric_page(metric, app, compiler):
     image_dir = os.path.join(RESULTS_ROOT, metric, app, compiler)
     md_path = os.path.join(WIKI_ROOT, metric, app, f"{compiler}.md")
@@ -18,9 +21,8 @@ def generate_metric_page(metric, app, compiler):
 
     with open(md_path, "w") as f:
         f.write(f"# {compiler.upper()} {metric.capitalize()} Results for {app.upper()}\n\n")
-        image_path = os.path.join(image_dir)
-        if os.path.exists(image_path):
-            for img in sorted(os.listdir(image_path)):
+        if os.path.exists(image_dir):
+            for img in sorted(os.listdir(image_dir)):
                 if img.endswith(".png"):
                     raw_url = f"https://github.com/{GITHUB_USER}/{GITHUB_REPO}/raw/{GITHUB_BRANCH}/{image_dir}/{img}"
                     f.write(f"![]({raw_url})\n\n")
@@ -43,8 +45,8 @@ def generate_index():
             lines.append(f"- **{app.upper()}**")
             app_path = os.path.join(metric_path, app)
             for compiler in sorted(os.listdir(app_path)):
-                page_path = f"{metric}/{app}/{compiler}.md"
-                lines.append(f"  - [{compiler.upper()}]({page_path})")
+                page_path = f"{metric}/{app}/{strip_md(compiler)}"
+                lines.append(f"  - [{strip_md(compiler).upper()}]({page_path})")
             lines.append("")  # spacing
 
     with open(INDEX_FILE, "w") as f:
@@ -56,7 +58,7 @@ def generate_sidebar():
         "- [UFS-WM Metrics Wiki](Home)",
         "",
         "## 📊 Regression Metrics",
-        "- [Index by App](Regression-Metrics-by-App.md)",
+        "- [Index by App](Regression-Metrics-by-App)",
         ""
     ]
 
@@ -74,8 +76,8 @@ def generate_sidebar():
             lines.append(f"- **{app.upper()}**")
             for file in sorted(os.listdir(app_path)):
                 if file.endswith(".md"):
-                    compiler = file.replace(".md", "")
-                    page_path = f"{metric}/{app}/{file}"
+                    compiler = strip_md(file)
+                    page_path = f"{metric}/{app}/{compiler}"
                     lines.append(f"  - [{compiler.upper()}]({page_path})")
             lines.append("")  # spacing
 

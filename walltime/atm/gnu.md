@@ -1,6 +1,6 @@
 # GNU Walltime Results for ATM
 
-![](gnu/control_c48_gnu.png)
+![](https://github.com/jkbk2004/ufs-wm-metrics/raw/main/results/by_app/walltime/atm/gnu/control_c48_gnu.png)
 
 ![](https://github.com/jkbk2004/ufs-wm-metrics/raw/main/results/by_app/walltime/atm/gnu/control_csawmg_debug_gnu.png)
 
